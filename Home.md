@@ -1,6 +1,6 @@
 Welcome to the Carriage wiki! 
 
-Here you'll find documents outlining Carriage's;
+Here you'll find documents outlining Carriage’s Business and Development Structure:
 1. [Project Planning](https://github.com/cs691-spring2021-team1-project/carriage/wiki/2.-Project-Planning)
 2. [Requirements Analysis](https://github.com/cs691-spring2021-team1-project/carriage/wiki/3.-High-Level-Design)
 3. [High-Level Design](https://github.com/cs691-spring2021-team1-project/carriage/wiki/4.-Requirements-Analysis)
